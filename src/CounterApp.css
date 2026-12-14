@@ -1,0 +1,57 @@
+h1 {
+    text-align: center;
+    color: darkcyan;
+    font-family: serif;
+    font-size: 50px;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: darkcyan;
+    color: white;
+    border: none;
+    border-radius: 12px;
+}
+
+button:hover {
+    background-color: grey;
+}
+
+.counter-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.counter-actions button {
+    margin: 10px 0;
+}
+
+body {
+    background-color:rgb(196, 251, 251);
+
+    
+}
+
+body{
+transition: background-color 0.5s ease-in;
+
+
+}
+
+.counter-container {
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
